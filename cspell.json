@@ -1,0 +1,30 @@
+{
+  "version": "0.2",
+  "language": "en,zh",
+  "words": [
+    "Kenney",
+    "tileset",
+    "tilesheet",
+    "spritesheet",
+    "tweens",
+    "yoyo",
+    "kbps",
+    "Freesound",
+    "Pyodide",
+    "Howler",
+    "Howl",
+    "Zustand",
+    "Blockly",
+    "Vite",
+    "Vitest",
+    "tailwindcss",
+    "dexie",
+    "framer"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "dist",
+    "*.lock",
+    "package-lock.json"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "app": {
+    "title": "Coding Adventure Kingdom",
+    "subtitle": "Turn learning to code into an adventure!",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  },
+  "nav": {
+    "home": "Home",
+    "map": "World Map",
+    "character": "Character",
+    "shop": "Shop",
+    "achievements": "Achievements",
+    "settings": "Settings"
+  },
+  "home": {
+    "welcome": "Welcome to Coding Adventure Kingdom!",
+    "startAdventure": "Start Adventure",
+    "continueJourney": "Continue Journey",
+    "createCharacter": "Create Character"
+  },
+  "character": {
+    "create": {
+      "title": "Create Your Character",
+      "nickname": "Adventurer Name",
+      "nicknamePlaceholder": "Enter your name",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "skinTone": "Skin Tone",
+      "hairStyle": "Hair Style",
+      "hairColor": "Hair Color",
+      "confirm": "Confirm",
+      "error": {
+        "nameRequired": "Please enter a name",
+        "nameTooLong": "Name cannot exceed 20 characters"
+      }
+    },
+    "stats": {
+      "level": "Level",
+      "xp": "XP",
+      "coins": "Coins",
+      "stars": "Stars"
+    }
+  },
+  "map": {
+    "regions": {
+      "forest": "Logic Forest",
+      "temple": "JavaScript Temple",
+      "castle": "Python Castle"
+    },
+    "locked": "Locked",
+    "completed": "Completed",
+    "boss": "BOSS Level"
+  },
+  "level": {
+    "story": "Story",
+    "instructions": "Instructions",
+    "hints": "Hints",
+    "showHint": "Show Hint",
+    "run": "Run Code",
+    "submit": "Submit",
+    "reset": "Reset Code",
+    "output": "Output",
+    "testResults": "Test Results",
+    "passed": "Passed",
+    "failed": "Failed",
+    "success": {
+      "title": "Level Complete!",
+      "xpGained": "+{{xp}} XP",
+      "coinsGained": "+{{coins}} Coins",
+      "continue": "Continue",
+      "retry": "Try Again"
+    },
+    "fail": {
+      "title": "Try Again!",
+      "message": "Some tests didn't pass. Keep going!"
+    }
+  },
+  "editor": {
+    "mode": {
+      "blockly": "Magic Blocks",
+      "code": "Spell Book"
+    },
+    "switchMode": "Switch Mode",
+    "generatedCode": "Generated Code"
+  },
+  "shop": {
+    "title": "Equipment Shop",
+    "buy": "Buy",
+    "owned": "Owned",
+    "equip": "Equip",
+    "unequip": "Unequip",
+    "equipped": "Equipped",
+    "notEnoughCoins": "Not enough coins",
+    "categories": {
+      "hat": "Hat",
+      "outfit": "Outfit",
+      "accessory": "Accessory",
+      "wand": "Wand",
+      "mount": "Mount"
+    },
+    "rarity": {
+      "common": "Common",
+      "rare": "Rare",
+      "epic": "Epic",
+      "legendary": "Legendary"
+    }
+  },
+  "achievements": {
+    "title": "Achievement Badges",
+    "unlocked": "Unlocked",
+    "locked": "Locked",
+    "progress": "Progress: {{current}}/{{target}}"
+  },
+  "daily": {
+    "title": "Daily Rewards",
+    "day": "Day {{day}}",
+    "claim": "Claim Reward",
+    "claimed": "Claimed",
+    "streak": "{{days}} day streak",
+    "rewards": {
+      "coins": "{{amount}} Coins",
+      "xp": "{{amount}} XP",
+      "mystery": "Mystery Box"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "sound": "Sound Effects",
+    "music": "Music",
+    "volume": "Volume",
+    "pythonMode": "Python Support",
+    "pythonModeDesc": "Enable Python Castle (requires longer loading)",
+    "exportData": "Export Save",
+    "importData": "Import Save",
+    "resetData": "Reset All Data",
+    "resetConfirm": "Are you sure you want to reset all data? This cannot be undone.",
+    "on": "On",
+    "off": "Off"
+  },
+  "mascot": {
+    "name": "Aimi",
+    "greeting": "Hi! I'm Aimi, your coding buddy!",
+    "encourage": "Great job! Keep it up!",
+    "hint": "Need a hint? Click me!"
+  },
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No"
+  }
+}

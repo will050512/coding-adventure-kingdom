@@ -1,0 +1,160 @@
+{
+  "app": {
+    "title": "程式冒險王國",
+    "subtitle": "讓學習程式設計變成一場冒險！",
+    "loading": "載入中...",
+    "error": "發生錯誤"
+  },
+  "nav": {
+    "home": "首頁",
+    "map": "世界地圖",
+    "character": "角色",
+    "shop": "商店",
+    "achievements": "成就",
+    "settings": "設定"
+  },
+  "home": {
+    "welcome": "歡迎來到程式冒險王國！",
+    "startAdventure": "開始冒險",
+    "continueJourney": "繼續旅程",
+    "createCharacter": "創建角色"
+  },
+  "character": {
+    "create": {
+      "title": "創建你的角色",
+      "nickname": "冒險者名稱",
+      "nicknamePlaceholder": "輸入你的名字",
+      "gender": "性別",
+      "male": "男",
+      "female": "女",
+      "skinTone": "膚色",
+      "hairStyle": "髮型",
+      "hairColor": "髮色",
+      "confirm": "確認創建",
+      "error": {
+        "nameRequired": "請輸入名稱",
+        "nameTooLong": "名稱不能超過 20 個字"
+      }
+    },
+    "stats": {
+      "level": "等級",
+      "xp": "經驗值",
+      "coins": "金幣",
+      "stars": "星星"
+    }
+  },
+  "map": {
+    "regions": {
+      "forest": "邏輯森林",
+      "temple": "JavaScript 神殿",
+      "castle": "Python 城堡"
+    },
+    "locked": "尚未解鎖",
+    "completed": "已完成",
+    "boss": "BOSS 關卡"
+  },
+  "level": {
+    "story": "故事背景",
+    "instructions": "教學說明",
+    "hints": "提示",
+    "showHint": "顯示提示",
+    "run": "執行程式",
+    "submit": "提交答案",
+    "reset": "重置程式碼",
+    "output": "輸出結果",
+    "testResults": "測試結果",
+    "passed": "通過",
+    "failed": "未通過",
+    "success": {
+      "title": "恭喜過關！",
+      "xpGained": "+{{xp}} 經驗值",
+      "coinsGained": "+{{coins}} 金幣",
+      "continue": "繼續冒險",
+      "retry": "再試一次"
+    },
+    "fail": {
+      "title": "再試一次！",
+      "message": "還有一些測試未通過，加油！"
+    }
+  },
+  "editor": {
+    "mode": {
+      "blockly": "魔法積木",
+      "code": "咒語書"
+    },
+    "switchMode": "切換模式",
+    "generatedCode": "生成的程式碼"
+  },
+  "shop": {
+    "title": "裝備商店",
+    "buy": "購買",
+    "owned": "已擁有",
+    "equip": "裝備",
+    "unequip": "卸下",
+    "equipped": "已裝備",
+    "notEnoughCoins": "金幣不足",
+    "categories": {
+      "hat": "帽子",
+      "outfit": "服裝",
+      "accessory": "配件",
+      "wand": "魔杖",
+      "mount": "坐騎"
+    },
+    "rarity": {
+      "common": "普通",
+      "rare": "稀有",
+      "epic": "史詩",
+      "legendary": "傳說"
+    }
+  },
+  "achievements": {
+    "title": "成就徽章",
+    "unlocked": "已解鎖",
+    "locked": "尚未解鎖",
+    "progress": "進度：{{current}}/{{target}}"
+  },
+  "daily": {
+    "title": "每日獎勵",
+    "day": "第 {{day}} 天",
+    "claim": "領取獎勵",
+    "claimed": "已領取",
+    "streak": "連續登入 {{days}} 天",
+    "rewards": {
+      "coins": "{{amount}} 金幣",
+      "xp": "{{amount}} 經驗值",
+      "mystery": "神秘寶箱"
+    }
+  },
+  "settings": {
+    "title": "設定",
+    "language": "語言",
+    "sound": "音效",
+    "music": "音樂",
+    "volume": "音量",
+    "pythonMode": "Python 支援",
+    "pythonModeDesc": "啟用 Python 城堡（需要較長載入時間）",
+    "exportData": "匯出存檔",
+    "importData": "匯入存檔",
+    "resetData": "重置所有資料",
+    "resetConfirm": "確定要重置所有資料嗎？此操作無法復原。",
+    "on": "開啟",
+    "off": "關閉"
+  },
+  "mascot": {
+    "name": "愛米",
+    "greeting": "嗨！我是愛米，你的程式學習夥伴！",
+    "encourage": "做得很好！繼續加油！",
+    "hint": "需要提示嗎？點我看看！"
+  },
+  "common": {
+    "confirm": "確認",
+    "cancel": "取消",
+    "save": "儲存",
+    "delete": "刪除",
+    "back": "返回",
+    "next": "下一步",
+    "close": "關閉",
+    "yes": "是",
+    "no": "否"
+  }
+}

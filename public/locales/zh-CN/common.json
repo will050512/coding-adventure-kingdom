@@ -1,0 +1,160 @@
+{
+  "app": {
+    "title": "程序冒险王国",
+    "subtitle": "让学习编程变成一场冒险！",
+    "loading": "加载中...",
+    "error": "发生错误"
+  },
+  "nav": {
+    "home": "首页",
+    "map": "世界地图",
+    "character": "角色",
+    "shop": "商店",
+    "achievements": "成就",
+    "settings": "设置"
+  },
+  "home": {
+    "welcome": "欢迎来到程序冒险王国！",
+    "startAdventure": "开始冒险",
+    "continueJourney": "继续旅程",
+    "createCharacter": "创建角色"
+  },
+  "character": {
+    "create": {
+      "title": "创建你的角色",
+      "nickname": "冒险者名称",
+      "nicknamePlaceholder": "输入你的名字",
+      "gender": "性别",
+      "male": "男",
+      "female": "女",
+      "skinTone": "肤色",
+      "hairStyle": "发型",
+      "hairColor": "发色",
+      "confirm": "确认创建",
+      "error": {
+        "nameRequired": "请输入名称",
+        "nameTooLong": "名称不能超过 20 个字"
+      }
+    },
+    "stats": {
+      "level": "等级",
+      "xp": "经验值",
+      "coins": "金币",
+      "stars": "星星"
+    }
+  },
+  "map": {
+    "regions": {
+      "forest": "逻辑森林",
+      "temple": "JavaScript 神殿",
+      "castle": "Python 城堡"
+    },
+    "locked": "尚未解锁",
+    "completed": "已完成",
+    "boss": "BOSS 关卡"
+  },
+  "level": {
+    "story": "故事背景",
+    "instructions": "教学说明",
+    "hints": "提示",
+    "showHint": "显示提示",
+    "run": "运行程序",
+    "submit": "提交答案",
+    "reset": "重置代码",
+    "output": "输出结果",
+    "testResults": "测试结果",
+    "passed": "通过",
+    "failed": "未通过",
+    "success": {
+      "title": "恭喜过关！",
+      "xpGained": "+{{xp}} 经验值",
+      "coinsGained": "+{{coins}} 金币",
+      "continue": "继续冒险",
+      "retry": "再试一次"
+    },
+    "fail": {
+      "title": "再试一次！",
+      "message": "还有一些测试未通过，加油！"
+    }
+  },
+  "editor": {
+    "mode": {
+      "blockly": "魔法积木",
+      "code": "咒语书"
+    },
+    "switchMode": "切换模式",
+    "generatedCode": "生成的代码"
+  },
+  "shop": {
+    "title": "装备商店",
+    "buy": "购买",
+    "owned": "已拥有",
+    "equip": "装备",
+    "unequip": "卸下",
+    "equipped": "已装备",
+    "notEnoughCoins": "金币不足",
+    "categories": {
+      "hat": "帽子",
+      "outfit": "服装",
+      "accessory": "配件",
+      "wand": "魔杖",
+      "mount": "坐骑"
+    },
+    "rarity": {
+      "common": "普通",
+      "rare": "稀有",
+      "epic": "史诗",
+      "legendary": "传说"
+    }
+  },
+  "achievements": {
+    "title": "成就徽章",
+    "unlocked": "已解锁",
+    "locked": "尚未解锁",
+    "progress": "进度：{{current}}/{{target}}"
+  },
+  "daily": {
+    "title": "每日奖励",
+    "day": "第 {{day}} 天",
+    "claim": "领取奖励",
+    "claimed": "已领取",
+    "streak": "连续登录 {{days}} 天",
+    "rewards": {
+      "coins": "{{amount}} 金币",
+      "xp": "{{amount}} 经验值",
+      "mystery": "神秘宝箱"
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "sound": "音效",
+    "music": "音乐",
+    "volume": "音量",
+    "pythonMode": "Python 支持",
+    "pythonModeDesc": "启用 Python 城堡（需要较长加载时间）",
+    "exportData": "导出存档",
+    "importData": "导入存档",
+    "resetData": "重置所有数据",
+    "resetConfirm": "确定要重置所有数据吗？此操作无法恢复。",
+    "on": "开启",
+    "off": "关闭"
+  },
+  "mascot": {
+    "name": "爱米",
+    "greeting": "嗨！我是爱米，你的编程学习伙伴！",
+    "encourage": "做得很好！继续加油！",
+    "hint": "需要提示吗？点我看看！"
+  },
+  "common": {
+    "confirm": "确认",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "back": "返回",
+    "next": "下一步",
+    "close": "关闭",
+    "yes": "是",
+    "no": "否"
+  }
+}

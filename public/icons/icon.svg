@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 背景 -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="castleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 圓形背景 -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)"/>
+  
+  <!-- 城堡主體 -->
+  <rect x="156" y="220" width="200" height="180" rx="10" fill="url(#castleGrad)"/>
+  
+  <!-- 城堡塔樓 -->
+  <rect x="136" y="160" width="60" height="240" rx="5" fill="url(#castleGrad)"/>
+  <rect x="316" y="160" width="60" height="240" rx="5" fill="url(#castleGrad)"/>
+  
+  <!-- 塔頂 -->
+  <polygon points="166,160 136,100 196,160" fill="#ef4444"/>
+  <polygon points="346,160 316,100 376,160" fill="#ef4444"/>
+  
+  <!-- 城堡旗幟 -->
+  <rect x="160" y="70" width="8" height="50" fill="#713f12"/>
+  <polygon points="168,70 168,100 200,85" fill="#22c55e"/>
+  <rect x="340" y="70" width="8" height="50" fill="#713f12"/>
+  <polygon points="348,70 348,100 380,85" fill="#22c55e"/>
+  
+  <!-- 城門 -->
+  <rect x="216" y="300" width="80" height="100" rx="40" ry="40" fill="#713f12"/>
+  
+  <!-- 窗戶 -->
+  <rect x="176" y="260" width="30" height="40" rx="15" ry="15" fill="#7dd3fc"/>
+  <rect x="306" y="260" width="30" height="40" rx="15" ry="15" fill="#7dd3fc"/>
+  
+  <!-- 程式碼符號 < / > -->
+  <text x="256" y="195" font-family="monospace" font-size="48" font-weight="bold" fill="white" text-anchor="middle">&lt;/&gt;</text>
+  
+  <!-- 星星裝飾 -->
+  <polygon points="100,130 104,142 117,142 107,150 111,163 100,155 89,163 93,150 83,142 96,142" fill="#fcd34d"/>
+  <polygon points="412,130 416,142 429,142 419,150 423,163 412,155 401,163 405,150 395,142 408,142" fill="#fcd34d"/>
+  <polygon points="256,80 260,92 273,92 263,100 267,113 256,105 245,113 249,100 239,92 252,92" fill="#fcd34d"/>
+</svg>
